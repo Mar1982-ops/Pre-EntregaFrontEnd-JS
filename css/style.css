@@ -469,6 +469,118 @@ border-color: #5C766D;
     color: #FFFFFF;
 }
 
+/* ==================== ESTILOS CHECKOUT / FINALIZAR RESERVA ==================== */
+.bloque-checkout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    margin: 2rem 0 4rem;
+    align-items: start;
+}
 
+.resumen-carrito,
+.formulario-compra {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.formulario-compra label {
+    display: block;
+    margin-top: 1.2rem;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.formulario-compra input {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.formulario-compra input:focus {
+    outline: none;
+    border-color: #819A91;
+    box-shadow: 0 0 0 3px rgba(129, 154, 145, 0.2);
+}
+
+.formulario-compra .boton,
+.boton-secundario {
+    font-family: inherit;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.formulario-compra .boton {
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 14px;
+    font-size: 1.05rem;
+    background-color: #5C766D;
+    color: #FFFFFF;
+}
+
+.formulario-compra .boton:hover {
+    background-color: #8A9A86;
+}
+
+.boton-secundario {
+    background-color: transparent;
+    color: #5C766D;
+    border: 1px solid #5C766D;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+
+.boton-secundario:hover {
+    background-color: #5C766D;
+    color: #FFFFFF;
+}
+
+
+.item-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    gap: 10px;
+}
+
+.total {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin: 1.5rem 0 1rem;
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    .bloque-checkout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==================== ESTILOS BOTONES CARRITO ==================== */
+.item-carrito button {
+    background: transparent;
+    border: none;
+    color: #c0392b;
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: 5px;
+    transition: transform 0.2s;
+}
+
+.item-carrito button:hover {
+    transform: scale(1.15);
+}
 
 

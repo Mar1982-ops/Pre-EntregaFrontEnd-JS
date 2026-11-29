@@ -28,10 +28,14 @@
                 <li><a href="#estudio">El Estudio</a></li>
                 <li><a href="#horarios">Horarios</a></li>
                 <li><a href="#contacto">Contacto</a></li>
-                <li><a href="#contacto" class="boton-menu">Reservar Clase</a></li>
+                <li>
+                    <a href="finalizar.html" class="boton-menu icono-carrito">
+                    <i class="fa-solid fa-calendar-check"></i> Mis reservas
+                    <span id="contador-carrito" class="contador">0</span>
+                    </a>
+                </li>
             </ul>
         </nav>
-    
     </div>
 </header>
 
@@ -154,8 +158,12 @@
     </div>
 </footer>
 
+<!-- SweetAlert2: libreria para mostrar alertas lindas -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.all.min.js"></script>
 
+<!-- El orden importa: primero los datos, despues las funciones -->
 <script src="js/ListaPracticas.js"></script>
+<script src="js/carrito.js"></script>
 <script src="js/index.js"></script>
 
 </body>

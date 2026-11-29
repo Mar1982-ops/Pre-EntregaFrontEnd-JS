@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Reserva - MarAMar Yoga</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<!-- ==================== HEADER ==================== -->
+<header>
+    <div class="contenedor barra-nav">
+        <div class="logo">MarAMar<span>Yoga</span></div>
+
+        <nav>
+            <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#practicas">Prácticas</a></li>
+            <li>
+            <a href="finalizar.html" class="boton-menu icono-carrito">
+                <i class="fa-solid fa-calendar-check"></i> Mis Reservas
+                <span id="contador-carrito" class="contador">0</span>
+            </a>
+            </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- ==================== MAIN ==================== -->
+<main class="contenedor">
+    <h2 class="titulo-seccion">Confirmar Reserva</h2>
+
+    <div class="bloque-checkout">
+
+    <!-- Columna 1: prácticas seleccionadas (lo llena js/finalizar.js) -->
+        <section class="resumen-carrito">
+            <h3>Tus prácticas elegidas</h3>
+            <div id="lista-carrito"></div>
+
+            <p class="total">Total estimado: <span id="total-carrito">$0</span></p>
+            <button class="boton-secundario" onclick="vaciarCarrito(); mostrarCarrito();">
+                🗑️ Vaciar reservas
+            </button>
+        </section>
+
+    <!-- Columna 2: datos del alumno/a -->
+        <section class="formulario-compra">
+            <h3>Tus datos</h3>
+
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Ej: Ana Pérez">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="ana@mail.com">
+
+            <button class="boton" onclick="finalizarReserva()">
+                <i class="fa-solid fa-check"></i> Confirmar reserva
+            </button>
+        </section>
+
+    </div>
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+    <p class="copyright">&copy; 2026 MarAMar Yoga - Todos los derechos reservados</p>
+</footer>
+
+<!-- SweetAlert2: librería para mostrar alertas lindas -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.all.min.js"></script>
+
+<!-- El orden importa: primero los datos, después las funciones -->
+<script src="js/ListaPracticas.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/finalizar.js"></script>
+
+</body>
+</html>

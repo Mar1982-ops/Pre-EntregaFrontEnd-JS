@@ -1,4 +1,9 @@
-const practicas =[
+/*#################################################
+    ARRAY DE PRACTICAS
+    Cada práctica es un objeto con sus datos
+    Todas las prácticas juntas forman un array (una lista)
+###################################################*/
+const practicas = [
 {
     id: 1,
     nombre: "Vinyasa Flow Yoga",
