@@ -1,18 +1,18 @@
-# 🧘‍♀️ MarAmar Yoga - Estudio de Yoga y Reserva de Prácticas
+# 🧘‍♀️ MarAMar Yoga - Estudio de Yoga & Bienestar
 
-Sitio web responsivo desarrollado como entrega final para el curso de **Front-End JS** de **Talento Tech**. Es la página oficial de **MarAmar Yoga**, un estudio de yoga cuya finalidad principal es permitir a los usuarios reservar clases entre 6 variedades de prácticas adaptadas a distintos gustos y necesidades, además de ofrecer información de contacto y ubicación.
+Sitio web responsivo desarrollado como entrega final para el curso de **Front-End JS** de **Talento Tech**. Es la página oficial de **MarAMar Yoga**, un estudio de yoga y bienestar cuya finalidad principal es permitir a los usuarios explorar horarios y reservar clases entre 6 variedades de prácticas presenciales y online para todos los niveles, además de ofrecer información de contacto y ubicación.
 
-🔗 **[Ver sitio web en vivo (GitHub Pages)](https://github.io)**
+🔗 **Ver sitio web en vivo:** https://mar1982-ops.github.io/Entrega_Final_FrontEnd-JS/
 
 ---
 
 ## ✨ Funcionalidades principales
 
-* **Catálogo de prácticas:** Presentación de 6 estilos diferentes de yoga para distintos gustos, niveles y necesidades.
-* **Carrito de reservas interactivo:** Permite agregar o quitar las prácticas seleccionadas y gestionar la reserva de forma dinámica.
+* **Catálogo de prácticas:** Presentación de 6 estilos diferentes de yoga para distintos gustos, niveles y necesidades (modalidad presencial y online).
+* **Carrito de reservas interactivo ("Mis reservas"):** Permite agregar o quitar las prácticas seleccionadas y visualizar el contador dinámico en la barra de navegación.
 * **Persistencia de datos:** Uso de `localStorage` para conservar las clases seleccionadas en el carrito aunque se recargue o cierre el navegador.
 * **Finalización de reserva (`finalizar.html`):** Vista dedicada para revisar y confirmar las prácticas elegidas.
-* **Contacto y ubicación:** Formulario funcional para realizar consultas, acompañado de datos de contacto y un mapa interactivo de Google Maps con la ubicación del estudio.
+* **Horarios, contacto y ubicación:** Grilla de horarios, formulario funcional para realizar consultas, datos de contacto y mapa interactivo de Google Maps con la ubicación del estudio (Belgrano, CABA).
 * **Diseño responsivo:** Adaptable a dispositivos móviles, tablets y pantallas de escritorio.
 
 ---
@@ -31,9 +31,9 @@ Sitio web responsivo desarrollado como entrega final para el curso de **Front-En
 ```text
 Entrega_Final_FrontEnd-JS/
 ├── css/            # Hojas de estilo del proyecto
-├── imagenes/       # Recursos gráficos y fotografías de MarAmar Yoga
+├── imagenes/       # Recursos gráficos y fotografías de MarAMar Yoga
 ├── js/             # Scripts para la lógica del carrito y validaciones
-├── index.html      # Página principal (inicio, prácticas, ubicación y contacto)
+├── index.html      # Página principal (inicio, prácticas, estudio, horarios, ubicación y contacto)
 ├── finalizar.html  # Página de resumen y confirmación de reserva
 └── README.md       # Documentación del proyecto
 ```
@@ -53,4 +53,5 @@ Entrega_Final_FrontEnd-JS/
 ## 👩‍💻 Autora
 
 * **Marcela A. Martin Baliari** – [@Mar1982-ops](https://github.com)
+
 
